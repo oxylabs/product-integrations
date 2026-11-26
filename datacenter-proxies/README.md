@@ -1,5 +1,5 @@
 <p align="center">
-    <a href="https://oxylabs.io/">
+    <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=product-integrations&utm_campaign=banner&groupid=877">
       <img src="../images/oxy_logo.png" alt="Oxylabs logo" width="218">
     </a>
 </p>

@@ -1,5 +1,5 @@
 <p align="center">
-    <a href="https://oxylabs.io/">
+    <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=product-integrations&utm_campaign=banner&groupid=877">
       <img src="../images/oxy_logo.png" alt="Oxylabs logo" width="218">
     </a>
 </p>
@@ -42,11 +42,11 @@ Our residential IPs originate from internet service providers (ISPs) all around 
 <br> 3. Get contacted by our team and set up your proxies or purchase using self-service portal
 <br> 4. Start scraping
 
-For a detailed guide on how to implement and start using Residential Proxies, check out our [quick start guide](https://oxylabs.io/blog/residential-proxies-quick-start-guide). 
+For a detailed guide on how to implement and start using Residential Proxies, check out our [quick start guide](https://oxylabs.io/blog/residential-proxies-quick-start-guide?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877). 
 
 Oxylabs Residential Proxies also have a self-service (Fast Checkout) feature for two of our residential proxy plans – Starter and Business. These options become available after [registering an account](https://dashboard.oxylabs.io/registration). 
 
-For a detailed breakdown on how to use our self-service, be sure to check out this [step-by-step guide](https://oxylabs.io/blog/fast-checkout-guide).
+For a detailed breakdown on how to use our self-service, be sure to check out this [step-by-step guide](https://oxylabs.io/blog/fast-checkout-guide?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877).
 
 And if you’d like to see a visual demonstration, check out the video below.
 

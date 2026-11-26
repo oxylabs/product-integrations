@@ -50,7 +50,7 @@ resources from your end:
 4. Contact our support team if you need any assistance.
 
 For a detailed guide on how to implement and start using Web Scraper API, 
-check out our [quick start guide](https://oxylabs.io/blog/web-scraper-api-quick-start-guide) and a [quick start GitHub repository](https://github.com/oxylabs/quick-start-guide).
+check out our [quick start guide](https://oxylabs.io/blog/web-scraper-api-quick-start-guide?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877) and a [quick start GitHub repository](https://github.com/oxylabs/quick-start-guide).
 
 ## Integrations
 
