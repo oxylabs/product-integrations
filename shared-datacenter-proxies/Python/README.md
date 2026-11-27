@@ -1,6 +1,6 @@
 # Datacenter Proxies Python Example
 
-This example demonstrates how to use [datacenter proxy API](https://developers.oxylabs.io/get-started/quick-start-proxies) 
+This example demonstrates how to use [datacenter proxy API](https://developers.oxylabs.io/get-started/quick-start-proxies?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877) 
 
 ## Global variables
 

@@ -33,7 +33,7 @@ from the most difficult websites.
 
 Web Unblocker uses a simple backconnect proxy (a single-entry node) and is compatible with your existing code.
 If you have already utilized proxies in your infrastructure, all you need to do is type in a Web Unblocker entry node
-instead of your current one. That’s it. Visit [Oxylabs documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker) for further guidelines.
+instead of your current one. That’s it. Visit [Oxylabs documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877) for further guidelines.
 
 ## Getting started
 <br> 1. Sign up for the Web Unblocker [1-week free trial](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)

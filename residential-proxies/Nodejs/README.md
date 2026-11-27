@@ -1,6 +1,6 @@
 # Residential Proxies NodeJs Example
 
-This example demonstrates how to use [residential proxy API](https://developers.oxylabs.io/residential-proxies/index.html#quick-start)
+This example demonstrates how to use [residential proxy API](https://developers.oxylabs.io/residential-proxies/index.html?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877#quick-start)
 
 ## Global variables
 

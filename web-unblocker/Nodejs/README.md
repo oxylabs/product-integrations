@@ -1,6 +1,6 @@
 # Web Unblocker NodeJs Example
 
-This example demonstrates how to use [Web Unblocker API](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker)
+This example demonstrates how to use [Web Unblocker API](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)
 
 ## Global variables
 
