@@ -37,14 +37,14 @@ Our residential IPs originate from internet service providers (ISPs) all around 
 [![](https://img.youtube.com/vi/uN8Y3MZpj8U/0.jpg)](https://www.youtube.com/watch?v=uN8Y3MZpj8U)
   
 ## Getting started
-<br> 1. [Create an Oxylabs account](https://dashboard.oxylabs.io/registration)
+<br> 1. [Create an Oxylabs account](https://dashboard.oxylabs.io/registration?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)
 <br> 2. Choose Residential Proxies as the desired product
 <br> 3. Get contacted by our team and set up your proxies or purchase using self-service portal
 <br> 4. Start scraping
 
 For a detailed guide on how to implement and start using Residential Proxies, check out our [quick start guide](https://oxylabs.io/blog/residential-proxies-quick-start-guide?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877). 
 
-Oxylabs Residential Proxies also have a self-service (Fast Checkout) feature for two of our residential proxy plans – Starter and Business. These options become available after [registering an account](https://dashboard.oxylabs.io/registration). 
+Oxylabs Residential Proxies also have a self-service (Fast Checkout) feature for two of our residential proxy plans – Starter and Business. These options become available after [registering an account](https://dashboard.oxylabs.io/registration?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877). 
 
 For a detailed breakdown on how to use our self-service, be sure to check out this [step-by-step guide](https://oxylabs.io/blog/fast-checkout-guide?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877).
 
