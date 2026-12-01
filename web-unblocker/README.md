@@ -36,7 +36,7 @@ If you have already utilized proxies in your infrastructure, all you need to do 
 instead of your current one. That’s it. Visit [Oxylabs documentation](https://developers.oxylabs.io/advanced-proxy-solutions/web-unblocker?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877) for further guidelines.
 
 ## Getting started
-<br> 1. Sign up for the Web Unblocker [1-week free trial](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)
+<br> 1. Sign up for [Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)
 <br> 2. Receive an email from us with your API user credentials
 <br> 3. Start scraping
 
