@@ -29,14 +29,14 @@ Oxylabs offers 20,000 Datacenter Proxies from 6 different locations.
 - Fast speed and reliable uptime 
   
 ## Getting started
-<br> 1. [Create an Oxylabs account](https://dashboard.oxylabs.io/registration)
+<br> 1. [Create an Oxylabs account](https://dashboard.oxylabs.io/registration?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)
 <br> 2. Choose  Datacenter Proxies as the desired product
 <br> 3. Purchase  Datacenter Proxies plan using dashboard
 <br> 4. Start scraping
 
 For a detailed guide on how to implement and start using  Datacenter Proxies, check out our [quick start guide](https://oxylabs.io/blog/-datacenter-proxies-quick-start-guide?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877). 
 
-Oxylabs Datacenter Proxies also have a self-service (Fast Checkout) feature for four of our datacenter proxy plans. These options become available after [registering an account](https://dashboard.oxylabs.io/registration).
+Oxylabs Datacenter Proxies also have a self-service (Fast Checkout) feature for four of our datacenter proxy plans. These options become available after [registering an account](https://dashboard.oxylabs.io/registration?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877).
 
 For a detailed breakdown on how to use our self-service and make first requests, be sure to check out video below.
 

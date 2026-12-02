@@ -44,7 +44,7 @@ resources from your end:
 
 ## Getting started
 
-1. [Create an Oxylabs account.](https://dashboard.oxylabs.io/registration)
+1. [Create an Oxylabs account.](https://dashboard.oxylabs.io/registration?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877)
 2. Choose Web Scraper API as the desired product.
 3. Set up your scraper and start scraping.
 4. Contact our support team if you need any assistance.
