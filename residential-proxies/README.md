@@ -26,9 +26,18 @@ Oxylabs offers 100M+ Residential Proxies from all around the world. They can be 
 - Unlimited concurrent sessions
 - IP whitelisting 
 - Sticky session support
+- Lookalike sessions (a lost exit node is replaced by a matching IP)
 - Public API
 - Global coverage (state & city)
 - Fast speed and uptime 
+ 
+### Lookalike sessions
+
+If the exit node goes offline, a lookalike session continues on an IP with the same city, ISP and device platform instead of an unrelated one. Use `sessid_similar_ip` in place of `sessid` in the proxy username:
+
+```text
+customer-USERNAME-cc-US-city-los_angeles-sessid_similar_ip-abc123-sesstime-30:PASSWORD
+```
  
 ## How Residential Proxies work
 
