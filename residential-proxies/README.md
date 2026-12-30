@@ -29,6 +29,7 @@ Oxylabs offers 100M+ Residential Proxies from all around the world. They can be 
 - Lookalike sessions (a lost exit node is replaced by a matching IP)
 - Public API
 - Global coverage (state & city)
+- Multiple country selection (up to 20 countries per request)
 - Fast speed and uptime 
  
 ### Lookalike sessions
@@ -39,6 +40,16 @@ If the exit node goes offline, a lookalike session continues on an IP with the s
 customer-USERNAME-cc-US-city-los_angeles-sessid_similar_ip-abc123-sesstime-30:PASSWORD
 ```
  
+### Multiple country selection
+
+A single request can target up to 20 countries instead of one. List the ISO 3166-1 alpha-2 codes, comma-separated, in the `cc` parameter of the proxy username:
+
+```text
+customer-USERNAME-cc-DE,FR,GB,US,LT:PASSWORD
+```
+
+IPs are distributed in proportion to the pool available in each country. Other location parameters (city, state, ASN, coordinates) do not apply alongside a country list. See the [location settings documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings?utm_source=github&utm_medium=referral&utm_content=product-integrations&groupid=877).
+
 ## How Residential Proxies work
 
 Our residential IPs originate from internet service providers (ISPs) all around the world. To better understand how they work, check out our video on Residential Proxies:
